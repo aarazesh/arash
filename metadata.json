@@ -1,0 +1,7 @@
+{
+  "name": "Win Win user 2",
+  "description": "A comprehensive financial super-app featuring wallet management, gold investment, and payment services in a sleek dark mode interface.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

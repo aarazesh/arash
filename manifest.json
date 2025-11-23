@@ -1,0 +1,21 @@
+{
+  "name": "Win Win Financial",
+  "short_name": "Win Win",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#181818",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2534/2534182.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2534/2534182.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
